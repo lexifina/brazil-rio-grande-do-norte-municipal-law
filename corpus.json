@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-grande-do-norte/municipal/acts",
+ "path": "brazil/rio-grande-do-norte/municipal/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Rio Grande do Norte (SAPL)",
+ "name": "Rio Grande do Norte: municipal chambers",
+ "code": "BR-RN-MUNICIPAL",
+ "language": "pt",
+ "coverage": "1 acts, 1 dated versions from 2025-09-24 to 2025-09-24; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-09-24",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Rio Grande do Norte (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
